@@ -1,0 +1,273 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: "Roboto", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+}
+
+
+.container {
+    max-width: 1020px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 30px;
+}
+
+.logo {
+    display: block;
+}
+
+.nav .right {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.list-item {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.bars{
+    display: none;
+}
+
+.list-item a {
+    color: #333;
+    font-size: 15px;
+    font-weight: 150%;
+    transition: .3s;
+    position: relative;
+}
+
+.list-item a:hover {
+    color: #ea625c;
+}
+
+.list-item a:after {
+    content: '';
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: transparent;
+}
+
+.list-item a:hover::after {
+    background-color: #ea625c;
+}
+
+.list-item a.active {
+    color: #ea625c;
+}
+
+.list-item a.active::after {
+    background-color: #ea625c;
+}
+
+.search {
+    width: 153px;
+    border-bottom: 1px solid #333;
+    padding-top: 6px;
+}
+
+.search input {
+    border: none;
+    outline: none;
+    font-size: 15px;
+    line-height: 150%;
+}
+
+.search input::placeholder {
+    color: #666
+}
+
+.base-btn {
+    padding: 12px;
+    width: 260px;
+    background: #ea625c;
+    color: #fff;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 150%;
+    text-transform: uppercase;
+    border: none;
+    border: 2px solid transparent;
+    transition: .3s;
+}
+
+.base-btn:hover {
+    cursor: pointer;
+    border-color: #ea625c;
+    background-color: transparent;
+    color: #333;
+}
+
+
+
+
+.title {
+    color: black;
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 120%;
+    margin-bottom: 30px;
+}
+
+.describtion {
+    color: #777;
+    font-size: 16px;
+    line-height: 150%;
+    border-left: 3px solid #888;
+    padding-left: 40px;
+    margin-bottom: 30px;
+}
+
+.hero {
+    margin-top: 80px;
+}
+
+.flex-between {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    height: 565px;
+}
+
+.hero__content .right {
+    width: 587px;
+    height: 565px;
+
+}
+
+.hero__content .left {
+    max-width: 490px;
+}
+
+.hero__content .right img {
+    width: inherit;
+    height: inherit;
+    position: absolute;
+    bottom: 0px;
+    left: calc(100% - 190px);
+}
+
+.cards {
+    padding: 70px 0;
+}
+
+
+.cards-content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.card {
+    max-width: 200px;
+
+}
+
+.card-title {
+    margin-bottom: 30px;
+    color: #222;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 150%;
+    text-transform: uppercase;
+}
+
+.card p {
+    color: #333;
+    font-size: 15px;
+    line-height: 160%;
+    margin-bottom: 20px;
+}
+
+.dotts {
+    display: flex;
+    gap: 10px;
+
+}
+
+.dotts span {
+    width: 8px;
+    height: 8px;
+    background: #ddd;
+}
+
+.learn-more {
+    color: #ea625c;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 160%;
+    text-transform: uppercase;
+    padding-left: 50px;
+    position: relative
+}
+
+.learn-more::before {
+    content: '';
+    display: block;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 3px;
+    background: #ea625c;
+}
+
+.about {
+    padding: 70px 0;
+
+}
+
+.about-info .left {
+    max-width: 490px;
+}
+
+.about-info .right {
+    width: 400px;
+    height: 600px;
+}
+
+.about-info .right img {
+    width: inherit;
+    height: 600px;
+}
+
+.info {
+    padding: 240px 0;
+    width: 100%;
+    background-image: url(../images/runners\ 1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+
+.info .left{
+    max-width: 490px;
+    margin-left: auto;
+}
+
+.info .left .title, .info .left .describtion    {
+    color: #fff;
+    border-color: #fff;
+}
